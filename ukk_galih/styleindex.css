@@ -1,0 +1,115 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    padding: 20px;
+}
+
+/* Navbar */
+nav {
+    background-color: #1f2937; /* abu gelap */
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+
+nav a {
+    color: #e5e7eb; /* abu muda */
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #3b82f6; /* biru */
+    color: white;
+}
+
+/* Header dan tombol tambah */
+h2 {
+    color: #1f2937;
+}
+
+div > a {
+    text-decoration: none;
+    background-color: #3b82f6;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+div > a:hover {
+    background-color: #2563eb; /* biru lebih gelap */
+}
+
+/* Tabel dashboard */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+table thead {
+    background-color: #3b82f6;
+    color: white;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+table tbody tr:hover {
+    background-color: #e0f2fe;
+}
+
+table a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
+
+/* Tabel aksi */
+table td a + a {
+    margin-left: 8px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    div > a {
+        margin-top: 10px;
+        display: inline-block;
+    }
+
+    table th, table td {
+        padding: 10px;
+    }
+}
